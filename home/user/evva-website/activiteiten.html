@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activiteiten 2025 • EVVA Asten</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .section-header { font-size: 2.5rem; line-height: 1.1; font-weight: 700; }
+        .card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card:hover { transform: translateY(-6px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+        .nav-link { transition: all 0.2s ease; }
+        .nav-link:hover { color: #2E7D32; }
+    </style>
+</head>
+<body class="bg-[#F8FAF5] text-[#1F2A1F]">
+    <!-- NAVIGATION -->
+    <nav class="bg-white border-b border-[#E5EDE3] sticky top-0 z-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex items-center justify-between px-6 py-5">
+                <div class="flex items-center gap-x-3">
+                    <div>
+                        <img src="assets/logo.png" alt="EVVA Logo" class="h-11 w-auto">
+                    </div>
+                    <div>
+                        <span class="font-bold text-3xl tracking-tighter">EVVA</span>
+                        <span class="text-[#2E7D32] text-sm font-medium block -mt-1">Asten</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="index.html" class="nav-link px-3 py-2 text-[#374151]">Home</a>
+                    <a href="kosten.html" class="nav-link px-3 py-2 text-[#374151]">Huren</a>
+                    <a href="activiteiten.html" class="nav-link px-3 py-2 text-[#2E7D32] font-semibold">Activiteiten</a>
+                    <a href="weetjes.html" class="nav-link px-3 py-2 text-[#374151]">Weetjes</a>
+                    <a href="reglement.html" class="nav-link px-3 py-2 text-[#374151]">Reglement</a>
+                    <a href="bestuur.html" class="nav-link px-3 py-2 text-[#374151]">Bestuur</a>
+                    <a href="galerij.html" class="nav-link px-3 py-2 text-[#374151]">Galerij</a>
+                </div>
+
+                <div class="flex items-center gap-x-3">
+                    <a href="index.html#contact" class="hidden md:block px-5 py-2.5 text-sm font-semibold bg-white border border-[#2E7D32] text-[#2E7D32] hover:bg-[#2E7D32] hover:text-white rounded-3xl transition-all">Contact</a>
+                    <a href="index.html#huren" class="px-6 py-2.5 text-sm font-semibold bg-[#2E7D32] hover:bg-[#256B29] text-white rounded-3xl transition-all flex items-center gap-x-2"><span>Word lid</span></a>
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center text-[#2E7D32]" id="mobile-menu-btn"><i class="fa-solid fa-bars text-xl"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-white border-b border-[#E5EDE3]">
+        <div class="max-w-screen-xl mx-auto px-6 py-16">
+            <div class="max-w-2xl">
+                <div class="text-[#2E7D32] text-sm font-semibold tracking-wider">AGENDA 2025</div>
+                <h1 class="section-header mt-3">Activiteiten 2025</h1>
+                <p class="mt-4 text-xl text-[#374151]">Elk jaar organiseren we gezellige activiteiten voor jong en oud.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-screen-xl mx-auto px-6 py-16">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Ruildag</div>
+                        <div class="text-[#64748B] mt-1">April &amp; September</div>
+                    </div>
+                    <i class="fa-solid fa-exchange-alt text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Ruilen van planten, zaden en oogst met andere leden. Een gezellige ochtend vol groen!</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Voor iedereen</div>
+            </div>
+
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Klusdag</div>
+                        <div class="text-[#64748B] mt-1">Maart &amp; Oktober</div>
+                    </div>
+                    <i class="fa-solid fa-tools text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Samen onderhoud aan het complex doen. Twee keer per jaar (voorjaar en najaar).</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Voor iedereen</div>
+            </div>
+
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Moestuincursus</div>
+                        <div class="text-[#64748B] mt-1">Mei &amp; Juni</div>
+                    </div>
+                    <i class="fa-solid fa-graduation-cap text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Leer alles over biologisch tuinieren, zaaien, oogsten en natuurlijke bestrijding.</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Voor beginners &amp; gevorderden</div>
+            </div>
+
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Vrijwilligersavond</div>
+                        <div class="text-[#64748B] mt-1">Juli &amp; September</div>
+                    </div>
+                    <i class="fa-solid fa-users text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Gezellige avond voor alle vrijwilligers. Samen eten en ontspannen na het werk!</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Voor vrijwilligers</div>
+            </div>
+
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Kinderdag</div>
+                        <div class="text-[#64748B] mt-1">Juni</div>
+                    </div>
+                    <i class="fa-solid fa-child text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Speciale dag voor kinderen: zaaien, wormen zoeken, en een kleine oogstwedstrijd.</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Voor kinderen</div>
+            </div>
+
+            <div class="bg-white border border-[#E5EDE3] p-8 rounded-3xl card">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <div class="font-bold text-xl">Open Dag</div>
+                        <div class="text-[#64748B] mt-1">Mei</div>
+                    </div>
+                    <i class="fa-solid fa-door-open text-3xl text-[#2E7D32]"></i>
+                </div>
+                <p class="mt-6 text-[#374151]">Kom een kijkje nemen! Rondleidingen en informatie voor nieuwe leden.</p>
+                <div class="mt-6 text-xs px-4 py-1 bg-[#F1F7EE] inline-block rounded-full">Open voor iedereen</div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="index.html#contact" class="inline-flex items-center px-8 py-4 bg-[#2E7D32] text-white font-semibold rounded-3xl hover:bg-[#256B29]">
+                Meld je aan voor een activiteit
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-[#1F2A1F] text-white/70 py-10">
+        <div class="max-w-screen-xl mx-auto px-6 text-center text-xs">
+            © 2026 Eerste Volkstuinvereniging Asten • <a href="index.html" class="hover:text-white">Terug naar Home</a>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        if (btn) {
+            btn.addEventListener('click', () => {
+                const menu = document.createElement('div');
+                menu.className = 'fixed inset-0 bg-black/70 z-[999] flex md:hidden';
+                menu.innerHTML = `
+                    <div class="w-3/4 max-w-xs bg-white h-full p-8">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="flex items-center gap-x-3">
+                                <div class="w-9 h-9 bg-[#2E7D32] rounded-2xl flex items-center justify-center">
+                                    <i class="fa-solid fa-seedling text-white text-2xl"></i>
+                                </div>
+                                <span class="font-bold text-2xl">EVVA</span>
+                            </div>
+                            <button class="text-2xl text-[#64748B]">×</button>
+                        </div>
+                        <div class="space-y-1 text-lg">
+                            <a href="index.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl">Home</a>
+                            <a href="kosten.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl">Huren</a>
+                            <a href="activiteiten.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl font-semibold text-[#2E7D32]">Activiteiten</a>
+                            <a href="weetjes.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl">Weetjes</a>
+                            <a href="reglement.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl">Reglement</a>
+                            <a href="nieuwsbrieven.html" class="block py-3 px-4 hover:bg-[#F8FAF5] rounded-2xl">Nieuwsbrieven</a>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(menu);
+                menu.querySelector('button').addEventListener('click', () => menu.remove());
+                menu.addEventListener('click', e => { if (e.target === menu) menu.remove(); });
+            });
+        }
+    </script>
+</body>
+</html>
